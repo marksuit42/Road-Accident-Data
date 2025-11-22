@@ -30,12 +30,11 @@ Icons & Conditional Formatting	UI enhancement
 Majority of casualties occurred under slight-injury category
 
 Cars contribute to the highest number of casualties
-
 Dry road surface conditions show unexpectedly high accidents
+Urban areas exhibit significantly more incidents compared to rural
+Monthly patterns reveal seasonal fluctuations in road incidents
 
 <img width="1348" height="733" alt="image" src="https://github.com/user-attachments/assets/755f108c-d342-4698-9187-dbcccd2a57fe" />
 
 
-Urban areas exhibit significantly more incidents compared to rural
 
-Monthly patterns reveal seasonal fluctuations in road incidents
